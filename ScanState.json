@@ -218,6 +218,16 @@
       "lastScanned": "2026-12-04",
       "bootstrap": true
     },
+    "569037": {
+      "label": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "firstSeen": "2026-12-11",
+      "lastScanned": "2026-12-11"
+    },
+    "569038": {
+      "label": "STARTER DECK -Baroque Works- [ST-38]",
+      "firstSeen": "2026-12-11",
+      "lastScanned": "2026-12-11"
+    },
     "569101": {
       "label": "BOOSTER PACK -ROMANCE DAWN- [OP-01]",
       "firstSeen": "2026-11-28",
@@ -365,13 +375,13 @@
     "569801": {
       "label": "Other Product Card",
       "firstSeen": "2026-11-28",
-      "lastScanned": "2026-12-04",
+      "lastScanned": "2026-12-11",
       "bootstrap": true
     },
     "569901": {
       "label": "Promotion card",
       "firstSeen": "2026-11-28",
-      "lastScanned": "2026-12-04",
+      "lastScanned": "2026-12-11",
       "bootstrap": true
     }
   }

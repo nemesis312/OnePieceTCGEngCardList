@@ -49964,6 +49964,652 @@
       ]
     },
     {
+      "CardNum": "#ST37-001",
+      "Rarity": "L",
+      "CardType": "LEADER",
+      "Name": "Monkey.D.Luffy",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-001.png?261124",
+      "Cost": "3",
+      "Attribute": "Strike",
+      "Power": "5000",
+      "Counter": "-",
+      "Color": "Red/Blue",
+      "Block": "5",
+      "Type": "Alabasta/Straw Hat Crew",
+      "Effect": "Under the rules of this game, you can only include {Alabasta} type cards in your deck.[When Attacking] Draw 2 cards. Then, at the end of this turn, trash cards from your hand until you have 7 cards in your hand.",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-001.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-002",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Usopp",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-002.png?261124",
+      "Cost": "2",
+      "Attribute": "Ranged",
+      "Power": "1000",
+      "Counter": "1000",
+      "Color": "Red",
+      "Block": "5",
+      "Type": "Alabasta/Straw Hat Crew",
+      "Effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)[On K.O.] K.O. up to 1 of your opponent's Characters with 2000 power or less.",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-002.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-003",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Sanji",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-003.png?261124",
+      "Cost": "2",
+      "Attribute": "Strike",
+      "Power": "3000",
+      "Counter": "2000",
+      "Color": "Red",
+      "Block": "5",
+      "Type": "Alabasta/Straw Hat Crew",
+      "Effect": "[On Play] If your Leader has the {Alabasta} type, K.O. up to 1 of your opponent's Characters with 4000 base power or less.",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-003.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-004",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Tony Tony.Chopper",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-004.png?261124",
+      "Cost": "4",
+      "Attribute": "Strike",
+      "Power": "6000",
+      "Counter": "1000",
+      "Color": "Red",
+      "Block": "5",
+      "Type": "Animal/Alabasta/Straw Hat Crew",
+      "Effect": "-",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-004.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-005",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Nami",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-005.png?261124",
+      "Cost": "1",
+      "Attribute": "Wisdom",
+      "Power": "1000",
+      "Counter": "2000",
+      "Color": "Red",
+      "Block": "5",
+      "Type": "Alabasta/Straw Hat Crew",
+      "Effect": "[Activate: Main] You may trash this Character: If your Leader has the {Alabasta} type, give up to 1 of your opponent's Characters −2000 power during this turn.",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-005.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-006",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Portgas.D.Ace",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-006.png?261124",
+      "Cost": "8",
+      "Attribute": "Special",
+      "Power": "8000",
+      "Counter": "-",
+      "Color": "Red",
+      "Block": "5",
+      "Type": "Alabasta/Whitebeard Pirates",
+      "Effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)[On Play] Give up to 1 of your opponent's Characters −3000 power during this turn.",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-006.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-007",
+      "Rarity": "SR",
+      "CardType": "CHARACTER",
+      "Name": "Monkey.D.Luffy",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-007.png?261124",
+      "Cost": "7",
+      "Attribute": "Strike",
+      "Power": "9000",
+      "Counter": "-",
+      "Color": "Red",
+      "Block": "5",
+      "Type": "Alabasta/Straw Hat Crew",
+      "Effect": "[Rush] (This card can attack on the turn in which it is played.)[Activate: Main] [Once Per Turn] You may trash 1 card from your hand: Negate the effect of up to 1 of your opponent's Characters with 10000 power or less during this turn.",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-007.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-008",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Roronoa Zoro",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-008.png?261124",
+      "Cost": "2",
+      "Attribute": "Slash",
+      "Power": "4000",
+      "Counter": "-",
+      "Color": "Red",
+      "Block": "5",
+      "Type": "Alabasta/Straw Hat Crew",
+      "Effect": "[DON!! x1] This Character gains +1000 power.",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-008.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-009",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Igaram",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-009.png?261124",
+      "Cost": "1",
+      "Attribute": "Ranged",
+      "Power": "2000",
+      "Counter": "2000",
+      "Color": "Blue",
+      "Block": "5",
+      "Type": "Alabasta",
+      "Effect": "If your {Alabasta} type Character would be removed from the field by your opponent's effect, you may place this Character at the bottom of the owner's deck instead.",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-009.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-010",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Koza",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-010.png?261124",
+      "Cost": "2",
+      "Attribute": "Slash",
+      "Power": "3000",
+      "Counter": "1000",
+      "Color": "Blue",
+      "Block": "5",
+      "Type": "Alabasta",
+      "Effect": "[On Play] Draw 1 card and trash 1 card from your hand.[On K.O.] Your opponent trashes 1 card from their hand.",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-010.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-011",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Smoker",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-011.png?261124",
+      "Cost": "6",
+      "Attribute": "Special",
+      "Power": "8000",
+      "Counter": "1000",
+      "Color": "Blue",
+      "Block": "5",
+      "Type": "Alabasta/Navy",
+      "Effect": "-",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-011.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-012",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Chaka & Pell",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-012.png?261124",
+      "Cost": "5",
+      "Attribute": "Slash",
+      "Power": "6000",
+      "Counter": "-",
+      "Color": "Blue",
+      "Block": "5",
+      "Type": "Alabasta",
+      "Effect": "[Rush] (This card can attack on the turn in which it is played.)[On Your Opponent's Attack] [Once Per Turn] You may trash 1 card from your hand: If your Leader has the {Alabasta} type, make this Character the new target of the attack.",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-012.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-013",
+      "Rarity": "SR",
+      "CardType": "CHARACTER",
+      "Name": "Nefeltari Vivi & Karoo",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-013.png?261124",
+      "Cost": "3",
+      "Attribute": "Slash/Strike",
+      "Power": "-",
+      "Counter": "1000",
+      "Color": "Blue",
+      "Block": "5",
+      "Type": "Animal/Alabasta",
+      "Effect": "[On K.O.] Play up to 1 Character card with a cost of 5 or less from your hand.[Activate: Main] [Once Per Turn] You may trash 1 card from your hand: Give up to 1 rested DON!! card to your Leader or 1 of your Characters. Then, if your opponent has 5 or more cards in their hand, your opponent trashes 1 card from their hand.",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-013.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-014",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Eyelashes",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-014.png?261124",
+      "Cost": "1",
+      "Attribute": "Strike",
+      "Power": "1000",
+      "Counter": "1000",
+      "Color": "Blue",
+      "Block": "5",
+      "Type": "Animal/Alabasta",
+      "Effect": "If you only have {Alabasta} type Characters, this Character gains [Blocker].(After your opponent declares an attack, you may rest this card to make it the new target of the attack.)",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-014.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-015",
+      "Rarity": "C",
+      "CardType": "EVENT",
+      "Name": "You're the One Who's a Minnow!!!",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-015.png?261124",
+      "Cost": "1",
+      "Attribute": "",
+      "Power": "-",
+      "Counter": "-",
+      "Color": "Red",
+      "Block": "5",
+      "Type": "Alabasta/Straw Hat Crew",
+      "Effect": "[Counter] If you only have {Alabasta} type Characters, up to 1 of your Leader or Character cards gains +4000 power during this battle.",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-015.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-016",
+      "Rarity": "C",
+      "CardType": "EVENT",
+      "Name": "You Still Don't Get It!!",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-016.png?261124",
+      "Cost": "1",
+      "Attribute": "",
+      "Power": "-",
+      "Counter": "-",
+      "Color": "Red",
+      "Block": "5",
+      "Type": "Alabasta/Straw Hat Crew",
+      "Effect": "[Main] If your Leader has the {Alabasta} type, K.O. up to 1 of your opponent's Characters with 3000 base power or less.[Counter] Your Leader gains +3000 power during this battle.",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-016.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST37-017",
+      "Rarity": "C",
+      "CardType": "EVENT",
+      "Name": "I'm Gonna Defeat You!!!",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-017.png?261124",
+      "Cost": "6",
+      "Attribute": "",
+      "Power": "-",
+      "Counter": "-",
+      "Color": "Red",
+      "Block": "5",
+      "Type": "Alabasta/Straw Hat Crew",
+      "Effect": "[Main] If you only have {Alabasta} type Characters, trash up to 1 of your opponent's Characters with 10000 base power or less.",
+      "CardSets": "Card Set(s)STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-017.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-001",
+      "Rarity": "L",
+      "CardType": "LEADER",
+      "Name": "Mr.0(Crocodile)",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-001.png?261124",
+      "Cost": "4",
+      "Attribute": "Special",
+      "Power": "5000",
+      "Counter": "-",
+      "Color": "Blue/Black",
+      "Block": "5",
+      "Type": "The Seven Warlords of the Sea/Baroque Works",
+      "Effect": "[When Attacking] You may trash 1 card from your hand: Draw 1 card.[Activate: Main] [Once Per Turn] You may K.O. 1 of your Characters with a type including \"Baroque Works\" and a base cost of 3 or more: Draw 1 card.",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-001.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-002",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Ms. Wednesday",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-002.png?261124",
+      "Cost": "5",
+      "Attribute": "Slash",
+      "Power": "6000",
+      "Counter": "2000",
+      "Color": "Blue",
+      "Block": "5",
+      "Type": "Baroque Works",
+      "Effect": "-",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-002.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-003",
+      "Rarity": "SR",
+      "CardType": "CHARACTER",
+      "Name": "Ms. All Sunday",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-003.png?261124",
+      "Cost": "5",
+      "Attribute": "Strike",
+      "Power": "6000",
+      "Counter": "-",
+      "Color": "Blue",
+      "Block": "5",
+      "Type": "Baroque Works",
+      "Effect": "[On Play] Your opponent trashes 1 card from their hand.[On K.O.] Play up to 1 Character card with a type including \"Baroque Works\" and a cost of 5 or less other than [Ms. All Sunday] from your hand. Then, give up to 1 of your opponent's Characters −2000 power during this turn.",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-003.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-004",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Miss.Goldenweek(Marianne)",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-004.png?261124",
+      "Cost": "4",
+      "Attribute": "Wisdom",
+      "Power": "5000",
+      "Counter": "1000",
+      "Color": "Blue",
+      "Block": "5",
+      "Type": "Baroque Works",
+      "Effect": "[On Play]/[On K.O.] Return up to 1 Character with a cost of 2 or less to the owner's hand.",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-004.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-005",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Miss Doublefinger(Zala)",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-005.png?261124",
+      "Cost": "4",
+      "Attribute": "Slash",
+      "Power": "6000",
+      "Counter": "-",
+      "Color": "Blue",
+      "Block": "5",
+      "Type": "Baroque Works",
+      "Effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)[On Play]/[On K.O.] Look at 3 cards from the top of your deck and place them at the top or bottom of the deck in any order. Then, draw 1 card and trash 1 card from your hand.",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-005.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-006",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Miss.Valentine(Mikita)",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-006.png?261124",
+      "Cost": "4",
+      "Attribute": "Strike",
+      "Power": "5000",
+      "Counter": "1000",
+      "Color": "Blue",
+      "Block": "5",
+      "Type": "Baroque Works",
+      "Effect": "[On K.O.] If your Leader's type includes \"Baroque Works\", draw 2 cards.",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-006.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-007",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Miss.MerryChristmas(Drophy)",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-007.png?261124",
+      "Cost": "3",
+      "Attribute": "Slash",
+      "Power": "2000",
+      "Counter": "1000",
+      "Color": "Blue",
+      "Block": "5",
+      "Type": "Baroque Works",
+      "Effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)[On K.O.] If you have 4 or less cards in your hand, draw 1 card.",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-007.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-008",
+      "Rarity": "SR",
+      "CardType": "CHARACTER",
+      "Name": "Mr.0(Crocodile)",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-008.png?261124",
+      "Cost": "7",
+      "Attribute": "Special",
+      "Power": "7000",
+      "Counter": "-",
+      "Color": "Black",
+      "Block": "5",
+      "Type": "The Seven Warlords of the Sea/Baroque Works",
+      "Effect": "[On Play]/[On K.O.] Choose one:• Play up to 1 Character card with a type including \"Baroque Works\" and a cost of 5 or less from your trash.• K.O. up to 1 of your opponent's Characters with a cost of 5 or less.",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-008.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-009",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Mr.1(Daz.Bonez)",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-009.png?261124",
+      "Cost": "5",
+      "Attribute": "Slash",
+      "Power": "6000",
+      "Counter": "-",
+      "Color": "Black",
+      "Block": "5",
+      "Type": "Baroque Works",
+      "Effect": "If you have 10 or more cards in your trash, this Character gains [Rush].(This card can attack on the turn in which it is played.)",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-009.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-010",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Mr.2.Bon.Kurei(Bentham)",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-010.png?261124",
+      "Cost": "4",
+      "Attribute": "Strike",
+      "Power": "2000",
+      "Counter": "2000",
+      "Color": "Black",
+      "Block": "5",
+      "Type": "Baroque Works",
+      "Effect": "[On K.O.] Play up to 1 Character card with a type including \"Baroque Works\" and a cost of 5 or less from your hand.",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-010.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-011",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Mr.3(Galdino)",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-011.png?261124",
+      "Cost": "3",
+      "Attribute": "Special",
+      "Power": "2000",
+      "Counter": "2000",
+      "Color": "Black",
+      "Block": "5",
+      "Type": "Baroque Works",
+      "Effect": "[On Play] Draw 1 card and trash 1 card from your hand.[On K.O.] K.O. up to 1 of your opponent's Characters with a cost of 2 or less.",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-011.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-012",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Mr.4(Babe)",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-012.png?261124",
+      "Cost": "5",
+      "Attribute": "Strike",
+      "Power": "6000",
+      "Counter": "1000",
+      "Color": "Black",
+      "Block": "5",
+      "Type": "Baroque Works",
+      "Effect": "[Activate: Main] [Once Per Turn] You may place 2 cards with a type including \"Baroque Works\" from your trash at the bottom of your deck in any order: This Character gains +2000 power until the end of your opponent's next End Phase.",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-012.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-013",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Mr.5(Gem)",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-013.png?261124",
+      "Cost": "6",
+      "Attribute": "Special",
+      "Power": "7000",
+      "Counter": "1000",
+      "Color": "Black",
+      "Block": "5",
+      "Type": "Baroque Works",
+      "Effect": "[On Play] If your Leader's type includes \"Baroque Works\" and your opponent has 2 or more Characters with a base cost of 4 or more, K.O. up to 1 of your opponent's Characters with a cost of 5 or less.[On K.O.] If your opponent has 6 or more cards in their hand, your opponent trashes 2 cards from their hand.",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-013.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-014",
+      "Rarity": "C",
+      "CardType": "CHARACTER",
+      "Name": "Mr.9",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-014.png?261124",
+      "Cost": "4",
+      "Attribute": "Strike",
+      "Power": "6000",
+      "Counter": "1000",
+      "Color": "Black",
+      "Block": "5",
+      "Type": "Baroque Works",
+      "Effect": "-",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-014.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-015",
+      "Rarity": "C",
+      "CardType": "EVENT",
+      "Name": "Don't Be So Full of Yourself. Fish Bait.",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-015.png?261124",
+      "Cost": "1",
+      "Attribute": "",
+      "Power": "-",
+      "Counter": "-",
+      "Color": "Blue",
+      "Block": "5",
+      "Type": "The Seven Warlords of the Sea/Baroque Works",
+      "Effect": "[Main] If your Leader's type includes \"Baroque Works\", return up to 1 Character with a cost of 2 or less to the owner's hand or place it at the bottom of the owner's deck.[Counter] Your Leader gains +3000 power during this battle.",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-015.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-016",
+      "Rarity": "C",
+      "CardType": "EVENT",
+      "Name": "Do You Realize Who I Am?!",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-016.png?261124",
+      "Cost": "1",
+      "Attribute": "",
+      "Power": "-",
+      "Counter": "-",
+      "Color": "Black",
+      "Block": "5",
+      "Type": "The Seven Warlords of the Sea/Baroque Works",
+      "Effect": "[Main] You may rest 1 of your DON!! cards: Add up to 1 card with a type including \"Baroque Works\" from your trash to your hand.[Counter] If you have 10 or more cards in your trash, up to 1 of your Leader or Character cards gains +4000 power during this battle.",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-016.png?261124"
+      ]
+    },
+    {
+      "CardNum": "#ST38-017",
+      "Rarity": "C",
+      "CardType": "EVENT",
+      "Name": "I've Won. Soon the Poison Will Start to Take Effect.",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-017.png?261124",
+      "Cost": "5",
+      "Attribute": "",
+      "Power": "-",
+      "Counter": "-",
+      "Color": "Black",
+      "Block": "5",
+      "Type": "The Seven Warlords of the Sea/Baroque Works",
+      "Effect": "[Main] K.O. up to 1 of your opponent's Characters with a cost of 5 or less. Then, K.O. up to 1 of your Characters with a type including \"Baroque Works\".",
+      "CardSets": "Card Set(s)STARTER DECK -Baroque Works- [ST-38]",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-017.png?261124"
+      ]
+    },
+    {
       "CardNum": "#P-044",
       "Rarity": "P",
       "CardType": "CHARACTER",
@@ -52181,6 +52827,25 @@
       "CardSets": "Card Set(s)Premium Card Collection - Flame-Flame Fruit Coliseum Edition",
       "Images": [
         "https://en.onepiece-cardgame.com/images/cardlist/card/P-154.png?261016"
+      ]
+    },
+    {
+      "CardNum": "#P-162",
+      "Rarity": "P",
+      "CardType": "CHARACTER",
+      "Name": "Mr.Prince",
+      "Img": "https://en.onepiece-cardgame.com/images/cardlist/card/P-162.png?261124",
+      "Cost": "1",
+      "Attribute": "Strike",
+      "Power": "2000",
+      "Counter": "2000",
+      "Color": "Blue",
+      "Block": "5",
+      "Type": "Alabasta/Straw Hat Crew",
+      "Effect": "Also treat this card's name as [Sanji] according to the rules.[On Play] Look at 5 cards from the top of your deck; reveal up to 1 {Alabasta} type card, add it to your hand and place the rest at the bottom of your deck in any order. Then, trash 1 card from your hand.",
+      "CardSets": "Card Set(s)Pirates Party 2027 Vol. 1",
+      "Images": [
+        "https://en.onepiece-cardgame.com/images/cardlist/card/P-162.png?261124"
       ]
     },
     {
